@@ -1,0 +1,3 @@
+[21:47:21 INF] Starting test AddEvent_WithRandomData_ShouldCreateSuccessfully
+[21:47:25 ERR] Test failed. Screenshot saved to C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Tests\bin\Debug\net10.0\screenshots\screenshot_20260315_214725_329.png
+[21:47:25 INF] Finished test AddEvent_WithRandomData_ShouldCreateSuccessfully with status Failed

@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.AssemblyInfo.cs
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\bin\Debug\net10.0\QA_Automation.Core.deps.json
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\bin\Debug\net10.0\QA_Automation.Core.dll
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\bin\Debug\net10.0\QA_Automation.Core.pdb
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.dll
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\refint\QA_Automation.Core.dll
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.pdb
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\ref\QA_Automation.Core.dll
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\bin\Debug\net10.0\QA_Automation.Core.xml
+C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Core\obj\Debug\net10.0\QA_Automation.Core.xml

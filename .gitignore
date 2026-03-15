@@ -1,0 +1,30 @@
+# Build outputs
+/bin/
+/obj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Test output
+/TestResults/
+/allure-results/
+/allure-report/
+/logs/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node
+node_modules/
+
+# Other
+*.log

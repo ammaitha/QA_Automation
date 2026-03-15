@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QA_Automation.Core/QA_Automation.Core.csproj" />
+  <Project Path="QA_Automation.Tests/QA_Automation.Tests.csproj" />
+</Solution>

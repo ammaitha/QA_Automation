@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>QA_Automation.Core</name>
+    </assembly>
+    <members>
+        <member name="T:QA_Automation.Core.Abstractions.IApiClient">
+            <summary>
+            Contract for HTTP API clients. Implement this interface to create
+            custom API clients with organization-specific auth, retry, or logging.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Abstractions.IConfigProvider">
+            <summary>
+            Contract for configuration providers. Implement to support custom
+            config sources (vault, database, remote config service).
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Abstractions.IDriverFactory">
+            <summary>
+            Contract for WebDriver creation. Implement to add custom browser
+            configurations, remote grid support, or cloud provider drivers (BrowserStack, Sauce Labs).
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Abstractions.ITestReporter">
+            <summary>
+            Contract for test reporting. Implement to integrate with Allure, ExtentReports,
+            ReportPortal, or any custom reporting system.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Configuration.ConfigManager">
+            <summary>
+            Centralized configuration manager. Loads settings from appsettings.json
+            and environment variables. Implements <see cref="T:QA_Automation.Core.Abstractions.IConfigProvider"/>
+            for teams that prefer dependency injection.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Data.ExcelDataWriter">
+            <summary>
+            Writes data to Excel files using EPPlus.
+            </summary>
+        </member>
+        <member name="M:QA_Automation.Core.Data.ExcelDataWriter.WriteSheet(System.String,System.String,System.Data.DataTable)">
+            <summary>
+            Writes a <see cref="T:System.Data.DataTable"/> to the specified sheet in an Excel file.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.DependencyInjection.ServiceCollectionExtensions">
+            <summary>
+            Extension methods for registering QA Automation Core services
+            with the Microsoft DI container.
+            </summary>
+        </member>
+        <member name="M:QA_Automation.Core.DependencyInjection.ServiceCollectionExtensions.AddQAAutomationCore(Microsoft.Extensions.DependencyInjection.IServiceCollection,System.String)">
+            <summary>
+            Registers all core QA Automation services with the DI container.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Drivers.DriverFactory">
+            <summary>
+            Creates WebDriver instances based on test configuration.
+            Implements <see cref="T:QA_Automation.Core.Abstractions.IDriverFactory"/> so teams can override with
+            remote grids, cloud providers, or custom browser configurations.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Extensions.WebDriverExtensions">
+            <summary>
+            Extension methods for <see cref="T:OpenQA.Selenium.IWebDriver"/> providing common
+            operations like screenshots, JavaScript execution, and navigation helpers.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Extensions.WebElementExtensions">
+            <summary>
+            Extension methods for <see cref="T:OpenQA.Selenium.IWebElement"/> providing common
+            element interaction patterns.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Integration.JiraClient">
+            <summary>
+            Placeholder for Jira/Xray integration.
+            Extend this class to push results or query data from Jira.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Utilities.RetryHelper">
+            <summary>
+            Provides retry logic with configurable delay and backoff for flaky operations.
+            </summary>
+        </member>
+        <member name="T:QA_Automation.Core.Utilities.ScreenshotHelper">
+            <summary>
+            Utility for capturing and saving screenshots during test execution.
+            </summary>
+        </member>
+    </members>
+</doc>

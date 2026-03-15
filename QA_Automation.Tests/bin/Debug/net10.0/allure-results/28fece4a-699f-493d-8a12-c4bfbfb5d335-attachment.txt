@@ -1,0 +1,20 @@
+[23:54:53 INF] Starting test Login_Create_Extract_Get_Delete_Validate_Event_Flow_From_UI
+     Warning:
+     The component "Fluent Assertions" is governed by the rules defined in the Xceed License Agreement and
+     the Xceed Fluent Assertions Community License. You may use Fluent Assertions free of charge for
+     non-commercial use only. An active subscription is required to use Fluent Assertions for commercial use.
+
+     Please contact Xceed Sales mailto:sales@xceed.com to acquire a subscription at a very low cost.
+
+     A paid commercial license supports the development and continued increasing support of
+     Fluent Assertions users under both commercial and community licenses. Help us
+     keep Fluent Assertions at the forefront of unit testing.
+
+     For more information, visit https://xceed.com/products/unit-testing/fluent-assertions/
+[23:55:58 ERR] UI chain test failed for payload file C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Tests\TestData\event-create-20260314182455-ce97b0d8.json
+OpenQA.Selenium.NoSuchElementException: Could not open the create event form using button and URL fallbacks.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+   at QA_Automation.Tests.Pages.EventHubEventsPage.EnsureCreateFormIsOpen() in C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Tests\Pages\EventHubEventsPage.cs:line 128
+   at QA_Automation.Tests.Pages.EventHubEventsPage.CreateEvent(EventCreateRequest payload) in C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Tests\Pages\EventHubEventsPage.cs:line 42
+   at QA_Automation.Tests.Tests.UITests.EventUiFlowTests.Login_Create_Extract_Get_Delete_Validate_Event_Flow_From_UI() in C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Tests\Tests\UITests\EventUiFlowTests.cs:line 42
+[23:55:58 ERR] Test failed. Screenshot saved to C:\Users\Admin\Desktop\QA_Automation\QA_Automation.Tests\bin\Debug\net10.0\screenshots\screenshot_20260314_235558_564.png
+[23:55:58 INF] Finished test Login_Create_Extract_Get_Delete_Validate_Event_Flow_From_UI with status Failed
